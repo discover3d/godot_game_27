@@ -1,0 +1,30 @@
+[gd_scene load_steps=4 format=3 uid="uid://cxmbmk1fn3b37"]
+
+[ext_resource type="PackedScene" uid="uid://oyaitlno2npi" path="res://Menus/Shared/Globe/earth.fbx" id="1_78sc2"]
+[ext_resource type="Script" path="res://Menus/Shared/Globe/GlobeSpin.gd" id="2_3ldrr"]
+
+[sub_resource type="Environment" id="Environment_khlc2"]
+background_mode = 1
+background_color = Color(0, 0, 0.0941176, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.772549, 0.772549, 0.772549, 1)
+
+[node name="LAN Menu" type="Node"]
+
+[node name="SpinningGlobe" type="Node3D" parent="."]
+
+[node name="earth" parent="SpinningGlobe" instance=ExtResource("1_78sc2")]
+transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 0, 0, 0)
+script = ExtResource("2_3ldrr")
+
+[node name="Skeleton3D" parent="SpinningGlobe/earth/RootNode/Armature" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, -1.42109e-14, 0, 1.42109e-14, 1, 0, 0, 0)
+
+[node name="Camera3D" type="Camera3D" parent="SpinningGlobe"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 11.6584)
+fov = 40.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="SpinningGlobe"]
+environment = SubResource("Environment_khlc2")
+
+[editable path="SpinningGlobe/earth"]

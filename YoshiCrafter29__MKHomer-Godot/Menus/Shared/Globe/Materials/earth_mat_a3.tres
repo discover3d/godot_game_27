@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://bw1hree0gntvo"]
+
+[ext_resource type="Texture2D" uid="uid://3rjmqg3mmx3e" path="res://Menus/Shared/Globe/earth-13f8de075e6785463e397fa369daaf10_earth_a3.png" id="1_prcg1"]
+
+[resource]
+resource_name = "earth_mat_a3"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_prcg1")
+metallic_specular = 0.0
+roughness = 0.0
+texture_filter = 0

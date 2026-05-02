@@ -1,0 +1,84 @@
+[gd_scene load_steps=10 format=3 uid="uid://dr3mhpiymw8gj"]
+
+[ext_resource type="Texture2D" uid="uid://bffgumc7ayjbn" path="res://Menus/Shared/Button/bg.png" id="1_h3u87"]
+[ext_resource type="Script" path="res://Menus/Shared/Button/ButtonScript.gd" id="1_x3efd"]
+[ext_resource type="Shader" path="res://Menus/Shared/Button/BGGrid.gdshader" id="2_qaggk"]
+[ext_resource type="Texture2D" uid="uid://wg8dfa5r8ron" path="res://Menus/Shared/Button/checker.png" id="3_61the"]
+[ext_resource type="Shader" path="res://Menus/Shared/Button/ButtonCorner.gdshader" id="4_ogni4"]
+[ext_resource type="Texture2D" uid="uid://b42ovuxkcv1iv" path="res://Menus/Shared/Button/corner.png" id="5_fnre6"]
+[ext_resource type="LabelSettings" uid="uid://t8cbu5otw0im" path="res://Menus/Shared/Button/LabelSettings.tres" id="6_sad6q"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_biosc"]
+shader = ExtResource("2_qaggk")
+shader_parameter/color = Vector4(0, 0.871, 1, 0.333)
+shader_parameter/progress = 13.215
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yvpqk"]
+resource_local_to_scene = true
+shader = ExtResource("4_ogni4")
+shader_parameter/offset = null
+shader_parameter/isSelected = true
+shader_parameter/color = Vector4(0, 0.871, 1, 1)
+shader_parameter/progress = 0.0
+
+[node name="TextureButton" type="TextureButton"]
+custom_minimum_size = Vector2(400, 60)
+offset_right = 400.0
+offset_bottom = 60.0
+stretch_mode = 1
+script = ExtResource("1_x3efd")
+
+[node name="Mask" type="NinePatchRect" parent="."]
+clip_children = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_h3u87")
+region_rect = Rect2(0, 0, 128, 64)
+patch_margin_left = 25
+patch_margin_right = 25
+
+[node name="Grid" type="TextureRect" parent="Mask"]
+texture_filter = 1
+texture_repeat = 2
+material = SubResource("ShaderMaterial_biosc")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -280.0
+offset_bottom = -52.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(8, 8)
+texture = ExtResource("3_61the")
+expand_mode = 1
+stretch_mode = 1
+
+[node name="Corner" type="NinePatchRect" parent="."]
+material = SubResource("ShaderMaterial_yvpqk")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_fnre6")
+region_rect = Rect2(0, 0, 128, 64)
+patch_margin_left = 25
+patch_margin_right = 25
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Button Content"
+label_settings = ExtResource("6_sad6q")
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://b455sqgol3ny8"]
+
+[ext_resource type="Texture2D" uid="uid://d4iedj4fhi7n1" path="res://Menus/Shared/Globe/earth-13f8de075e6785463e397fa369daaf10_earth_c5.png" id="1_tgtvp"]
+
+[resource]
+resource_name = "earth_mat_c5"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_tgtvp")
+roughness = 0.0
+texture_filter = 0

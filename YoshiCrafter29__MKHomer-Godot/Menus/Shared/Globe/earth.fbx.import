@@ -1,0 +1,151 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://oyaitlno2npi"
+path="res://.godot/imported/earth.fbx-13f8de075e6785463e397fa369daaf10.scn"
+
+[deps]
+
+source_file="res://Menus/Shared/Globe/earth.fbx"
+dest_files=["res://.godot/imported/earth.fbx-13f8de075e6785463e397fa369daaf10.scn"]
+
+[params]
+
+nodes/root_type="Node3D"
+nodes/root_name="Scene Root"
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+import_script/path=""
+_subresources={
+"materials": {
+"earth_mat_a1": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/earth_mat_a1.tres"
+},
+"earth_mat_a2": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/earth_mat_a2.tres"
+},
+"earth_mat_a3": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/earth_mat_a3.tres"
+},
+"earth_mat_a4": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/earth_mat_a4.tres"
+},
+"earth_mat_a6": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/earth_mat_a6.tres"
+},
+"earth_mat_a7": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/earth_mat_a7.tres"
+},
+"earth_mat_a8": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/earth_mat_a8.tres"
+},
+"earth_mat_b5": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/earth_mat_b5.tres"
+},
+"earth_mat_b6": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/earth_mat_b6.tres"
+},
+"earth_mat_b7": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/earth_mat_b7.tres"
+},
+"earth_mat_c1": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/earth_mat_c1.tres"
+},
+"earth_mat_c3": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/earth_mat_c3.tres"
+},
+"earth_mat_c5": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/earth_mat_c5.tres"
+},
+"earth_mat_c8": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/earth_mat_c8.tres"
+},
+"eu_mat_a1": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/eu_mat_a1.tres"
+},
+"eu_mat_a2": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/eu_mat_a2.tres"
+},
+"eu_mat_a3": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/eu_mat_a3.tres"
+},
+"eu_mat_b1": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/eu_mat_b1.tres"
+},
+"eu_mat_b2": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/eu_mat_b2.tres"
+},
+"eu_mat_b3": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/eu_mat_b3.tres"
+},
+"japan_mat": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/japan_mat.tres"
+},
+"luminous_mat": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/luminous_mat.tres"
+},
+"southpole_mat": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/southpole_mat.tres"
+},
+"usa_mat_a1": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/usa_mat_a1.tres"
+},
+"usa_mat_a2": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/usa_mat_a2.tres"
+},
+"usa_mat_a3": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/usa_mat_a3.tres"
+},
+"usa_mat_b1": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/usa_mat_b1.tres"
+},
+"usa_mat_b2": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/usa_mat_b2.tres"
+},
+"usa_mat_b3": {
+"use_external/enabled": true,
+"use_external/path": "res://Menus/Shared/Globe/Materials/usa_mat_b3.tres"
+}
+}
+}
+gltf/embedded_image_handling=1

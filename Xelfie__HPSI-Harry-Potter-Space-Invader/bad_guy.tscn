@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://ds0wxq4ddfmlg"]
+
+[ext_resource type="Script" path="res://bad_guy.gd" id="1_15pbv"]
+[ext_resource type="Texture2D" uid="uid://dx443eyf0rfv0" path="res://6ecea0e7-ce06-47a7-9203-573f2fd94eaa.png" id="1_reayq"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5nq2r"]
+radius = 35.0
+height = 96.0
+
+[node name="BadGuy" type="Area2D" groups=["enemies"]]
+script = ExtResource("1_15pbv")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(112.5, 134.5)
+scale = Vector2(0.176563, 0.176563)
+texture = ExtResource("1_reayq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(109, 134)
+shape = SubResource("CapsuleShape2D_5nq2r")
+
+[node name="Timer" type="Timer" parent="."]
+
+[connection signal="body_entered" from="." to="." method="on_body_entered"]

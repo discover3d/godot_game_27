@@ -1,0 +1,45 @@
+[gd_scene load_steps=17 format=2]
+
+[ext_resource path="res://Assets/Sprites/Sprites/Enemy/Move/Enemy_Move4.png" type="Texture" id=1]
+[ext_resource path="res://Assets/Sprites/Sprites/Enemy/Move/Enemy_Move2.png" type="Texture" id=2]
+[ext_resource path="res://Assets/Sprites/Sprites/Enemy/Death/Enemy_Death2.png" type="Texture" id=3]
+[ext_resource path="res://Assets/Sprites/Sprites/Enemy/Death/Enemy_Death3.png" type="Texture" id=4]
+[ext_resource path="res://Assets/Sprites/Sprites/Enemy/Move/Enemy_Move5.png" type="Texture" id=5]
+[ext_resource path="res://Assets/Sprites/Sprites/Enemy/Death/Enemy_Death1.png" type="Texture" id=6]
+[ext_resource path="res://Assets/Sprites/Sprites/Enemy/Move/Enemy_Move6.png" type="Texture" id=7]
+[ext_resource path="res://Assets/Sprites/Sprites/Enemy/Move/Enemy_Move3.png" type="Texture" id=8]
+[ext_resource path="res://Assets/Sprites/Sprites/Enemy/Death/Enemy_Death5.png" type="Texture" id=9]
+[ext_resource path="res://Assets/Sprites/Sprites/Enemy/Death/Enemy_Death6.png" type="Texture" id=10]
+[ext_resource path="res://Assets/Sprites/Sprites/Enemy/Death/Enemy_Death7.png" type="Texture" id=11]
+[ext_resource path="res://Assets/Sprites/Sprites/Enemy/Death/Enemy_Death4.png" type="Texture" id=12]
+[ext_resource path="res://Assets/Sprites/Sprites/Enemy/Move/Enemy_Move1.png" type="Texture" id=13]
+[ext_resource path="res://Scenes/Enemy.gd" type="Script" id=14]
+
+[sub_resource type="SpriteFrames" id=1]
+animations = [ {
+"frames": [ ExtResource( 6 ), ExtResource( 3 ), ExtResource( 4 ), ExtResource( 12 ), ExtResource( 9 ), ExtResource( 10 ), ExtResource( 11 ) ],
+"loop": false,
+"name": "death",
+"speed": 5.0
+}, {
+"frames": [ ExtResource( 13 ), ExtResource( 2 ), ExtResource( 8 ), ExtResource( 1 ), ExtResource( 5 ), ExtResource( 7 ) ],
+"loop": true,
+"name": "move",
+"speed": 5.0
+} ]
+
+[sub_resource type="CircleShape2D" id=2]
+
+[node name="Enemy" type="KinematicBody2D"]
+scale = Vector2( 4, 4 )
+script = ExtResource( 14 )
+
+[node name="AnimatedSprite" type="AnimatedSprite" parent="."]
+frames = SubResource( 1 )
+animation = "move"
+frame = 3
+playing = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2( 0.5, 8.5 )
+shape = SubResource( 2 )

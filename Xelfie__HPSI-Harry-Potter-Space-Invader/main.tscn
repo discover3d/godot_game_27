@@ -1,0 +1,53 @@
+[gd_scene load_steps=11 format=3 uid="uid://dqy22axflwke8"]
+
+[ext_resource type="Script" path="res://main.gd" id="1_6b54h"]
+[ext_resource type="Texture2D" uid="uid://b8ggl6asc52ch" path="res://Mountain-Lake-Landscape-Pixel-Art-Graphics-59572554-1-1-580x387.jpg" id="1_khd85"]
+[ext_resource type="Texture2D" uid="uid://ckos3ts336cci" path="res://quiditch.jpeg" id="2_l6srn"]
+[ext_resource type="Script" path="res://main_character.gd" id="3_otadh"]
+[ext_resource type="PackedScene" uid="uid://tvvl26pbldfg" path="res://spell.tscn" id="4_w626u"]
+[ext_resource type="Texture2D" uid="uid://bb8t8n8d61eyy" path="res://image-removebg-preview.png" id="5_0lof3"]
+[ext_resource type="Script" path="res://enemies.gd" id="6_tyb8b"]
+[ext_resource type="PackedScene" uid="uid://ds0wxq4ddfmlg" path="res://bad_guy.tscn" id="7_qbdta"]
+[ext_resource type="AudioStream" uid="uid://i7qyvvpdlom8" path="res://mutantdie.wav" id="9_l8a3g"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_30doq"]
+radius = 31.0
+height = 78.0
+
+[node name="RootNode" type="Node2D"]
+position = Vector2(0, -8)
+script = ExtResource("1_6b54h")
+
+[node name="background" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(752, 445)
+scale = Vector2(2.57881, 2.57881)
+texture = ExtResource("1_khd85")
+
+[node name="background2" type="Sprite2D" parent="."]
+position = Vector2(752.696, 460)
+scale = Vector2(4.99131, 5.35714)
+texture = ExtResource("2_l6srn")
+
+[node name="Main character" type="CharacterBody2D" parent="." groups=["player"]]
+position = Vector2(3, 3)
+script = ExtResource("3_otadh")
+spell_sprite_scene = ExtResource("4_w626u")
+
+[node name="Character resting" type="Sprite2D" parent="Main character"]
+position = Vector2(1182.5, 557.714)
+scale = Vector2(0.182, 0.186856)
+texture = ExtResource("5_0lof3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Main character"]
+position = Vector2(1182, 557.559)
+shape = SubResource("CapsuleShape2D_30doq")
+
+[node name="Enemies" type="Node2D" parent="."]
+position = Vector2(2, -1)
+script = ExtResource("6_tyb8b")
+enemy_scene = ExtResource("7_qbdta")
+
+[node name="GoodbyeBadGuy" type="AudioStreamPlayer2D" parent="Enemies"]
+position = Vector2(-2, 1)
+stream = ExtResource("9_l8a3g")

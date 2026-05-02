@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://bop81yvkmux85"]
+
+[ext_resource type="Texture2D" uid="uid://dktc45ktw6c2m" path="res://Menus/Shared/Globe/earth-13f8de075e6785463e397fa369daaf10_usa_b1.png" id="1_krbp4"]
+
+[resource]
+resource_name = "usa_mat_b1"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_krbp4")
+roughness = 0.0
+texture_filter = 0

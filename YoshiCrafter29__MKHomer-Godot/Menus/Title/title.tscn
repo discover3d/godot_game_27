@@ -1,0 +1,73 @@
+[gd_scene load_steps=5 format=3 uid="uid://dee8p8v1us3i5"]
+
+[ext_resource type="Script" path="res://Menus/Title/TitleHandler.gd" id="1_srbj7"]
+[ext_resource type="Texture2D" uid="uid://bbm5bh51iln6p" path="res://Menus/Title/logo.png" id="1_vki5k"]
+[ext_resource type="AudioStream" uid="uid://dm2rj3vro4mih" path="res://Menus/Title/Title.mp3" id="2_p3fuq"]
+[ext_resource type="AudioStream" uid="uid://ds32cdhu4o353" path="res://Menus/Shared/SFX/SE_UI_TITLE_OUT.wav" id="4_4s0bj"]
+
+[node name="Main Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_srbj7")
+
+[node name="BG" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Logo" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -320.0
+offset_top = 40.0
+offset_right = 320.0
+offset_bottom = 288.0
+grow_horizontal = 2
+texture = ExtResource("1_vki5k")
+expand_mode = 1
+
+[node name="PressEnter_Bump" type="RichTextLabel" parent="."]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = 120.0
+offset_bottom = 160.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(640, 20)
+bbcode_enabled = true
+text = "[outline_size=8][outline_color=#AAA][font_size=40][center][font=Fonts/MK.ttf][color=#FFF]Press ENTER to continue"
+
+[node name="PressEnter" type="RichTextLabel" parent="."]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = 120.0
+offset_bottom = 160.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(640, 20)
+bbcode_enabled = true
+text = "[outline_size=8][outline_color=#000][font_size=40][center][font=Fonts/MK.ttf][color=white]Press ENTER to continue"
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_p3fuq")
+autoplay = true
+bus = &"Music"
+
+[node name="SelectSFX" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_4s0bj")
+bus = &"Music"

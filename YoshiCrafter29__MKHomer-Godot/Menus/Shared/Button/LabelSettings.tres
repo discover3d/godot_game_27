@@ -1,0 +1,9 @@
+[gd_resource type="LabelSettings" load_steps=2 format=3 uid="uid://t8cbu5otw0im"]
+
+[ext_resource type="FontFile" uid="uid://c5xu0m2pa4u27" path="res://Fonts/MK.ttf" id="1_r0r8e"]
+
+[resource]
+font = ExtResource("1_r0r8e")
+font_size = 24
+outline_size = 6
+outline_color = Color(0, 0, 0, 0.588235)

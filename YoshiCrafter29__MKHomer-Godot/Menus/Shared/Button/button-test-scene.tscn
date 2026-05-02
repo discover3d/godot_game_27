@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3 uid="uid://cfdkug2si4im4"]
+
+[ext_resource type="PackedScene" uid="uid://dr3mhpiymw8gj" path="res://Menus/Shared/Button/Button.tscn" id="1_33wx2"]
+
+[node name="VBoxContainer" type="VBoxContainer"]
+custom_minimum_size = Vector2(360, 20)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="TextureButton" parent="." instance=ExtResource("1_33wx2")]
+layout_mode = 2
+
+[node name="TextureButton2" parent="." instance=ExtResource("1_33wx2")]
+layout_mode = 2
